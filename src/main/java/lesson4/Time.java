@@ -19,7 +19,6 @@ public class Time {
             return "Good morning!";
         }
 
-
     }
     void printClock(int hour2) {
         if(hour2 > 24 || hour2 < 0) {
