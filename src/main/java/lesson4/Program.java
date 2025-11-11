@@ -6,16 +6,24 @@ public class Program {
 
     public static void main(String[] args) {
 
+        State state = new State();
+        System.out.println("Final value: " + state.value);
 
-        /*Person person = new Person();
-        person.print();
 
-        Person person2 = new Person("Vasya");
-        person2.print();*/
 
-        Person person3 = new Person(34);
-        person3.print();
 
+
+
+
+//        Person person = new Person();
+//        person.print();
+//
+//        Person person2 = new Person("Vasya");
+//        person2.print();
+//
+//        Person person3 = new Person(34);
+//        person3.print();
+//
 //        Person person4 = new Person("Kira", 85);
 //        person4.print();
 

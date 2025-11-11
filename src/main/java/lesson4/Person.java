@@ -5,10 +5,13 @@ public class Person {
     String name;
     int age;
 
-    Person() {
-        System.out.println("Created object Person");
+    /*начало блока инициализатора*/ {
         name = "Ivan";
         age = 25;
+    }
+
+    /*конец блока инициализатора*/
+    Person() {
     }
 
     Person(String user) {
