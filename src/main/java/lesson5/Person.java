@@ -1,6 +1,6 @@
 package lesson5;
 
-public class Person {
+    public class Person {
 
     int age;
     static int retirementAge;
